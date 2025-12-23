@@ -1,0 +1,578 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+    background: #fff8f0; 
+    color: #333333;
+    line-height: 1.6;
+}
+
+body {
+   /* background-image: url('img/bg.jpg'); */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* ===== Vídeo de fundo ===== */
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.caixa-principal {
+    background: linear-gradient(145deg, #fff8f0, #ffe6cc);
+    border: 1px solid #ffb74d;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 6px 20px rgba(255, 143, 0, 0.25);
+    margin-bottom: 32px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.caixa-principal h2 {
+    font-size: 32px;
+    color: #e65100;
+    margin-bottom: 16px;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.caixa-principal p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #5d4037;
+    margin-bottom: 16px;
+}
+
+.caixa-principal ul {
+    list-style-type: disc;
+    padding-left: 24px;
+    margin-bottom: 16px;
+}
+
+.caixa-principal ul li {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #6d4c41;
+    margin-bottom: 8px;
+}
+
+.caixa-principal strong {
+    color: #f57c00;
+}
+
+.caixa-principal strong.inicio-verde {
+    color: #43a047;
+}
+
+.caixa-principal strong.fim-vermelho {
+    color: #f44336;
+}
+
+/* ===== Cabeçalho e Rodapé ===== */
+.header, .footer {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    text-align: center;
+    padding: 32px 16px;
+    font-size: 20.8px;
+    font-weight: 900;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    border-radius: 12px;
+    margin: 32px 0;
+    position: relative;
+    backdrop-filter: blur(6px);
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    letter-spacing: 0.5px;
+}
+
+.header h1, .footer h1 {
+    font-size: 36.8px;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.header h1 span, .footer span {
+    color: #ffeb3b;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+}
+
+.footer img {
+    margin-top: 24px;
+    border-radius: 12px;
+    width: 200px;
+    height: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.footer img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* ===== Conteúdo ===== */
+td {
+    vertical-align: top;
+    padding: 16px;
+}
+
+.intro-text {
+    margin-bottom: 24px;
+    color: #555555;
+    text-align: justify;
+}
+
+/* ===== Cards de Jogos ===== */
+.card {
+  position: relative;
+  background: #fff8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 550px;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom: 2px solid #ffd699;
+}
+
+.card-content {
+  padding: 16px;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-content h3 {
+  font-size: 20.8px;
+  font-weight: bold;
+  margin-bottom: 4.8px;
+  color: #ff8f00;
+}
+
+.card-content h4 {
+  font-size: 14.4px;
+  font-weight: normal;
+  color: #666;
+  margin-bottom: 9.6px;
+}
+
+.card-content p {
+  font-size: 15.2px;
+  line-height: 1.4;
+  color: #555;
+  margin-bottom: 16px;
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6.4px;
+  margin-bottom: 16px;
+}
+
+.card-tags span {
+  background: #ffe0b2;
+  padding: 4.8px 9.6px;
+  border-radius: 8px;
+  font-size: 12.8px;
+  color: #333;
+  border: 1px solid #ffd699;
+  transition: background 0.3s ease;
+}
+
+.card-tags span:hover {
+  background: #ffd699;
+}
+
+.card-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 14.4px;
+  margin-top: 8px;
+  gap: 4.8px;
+  flex-wrap: nowrap;
+}
+
+.card-footer .data {
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 4.8px;
+}
+
+.card-footer .preco,
+.card-footer .preco-antigo {
+  font-weight: bold;
+  color: #43a047;
+}
+
+.card-footer .preco-antigo {
+  text-decoration: line-through;
+  font-size: 12.8px;
+  color: #e57373;
+  margin-right: 0;
+}
+
+.card .btn {
+  display: inline-block;
+  width: 100%;
+  margin-top: 16px;
+  padding: 9.6px;
+  text-align: center;
+  background: linear-gradient(90deg, #ffa726, #ffcc80);
+  color: #333;
+  font-weight: bold;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.card .btn:hover {
+  background: linear-gradient(90deg, #ffb74d, #ffe0b2);
+}
+
+.badge-desconto {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #ffa726;
+  color: #fff;
+  font-weight: bold;
+  padding: 6.4px 12.8px;
+  border-radius: 6px;
+  font-size: 14.4px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+.no-discount {
+  display: none;
+}
+
+.avaliacao {
+  margin: 12.8px 0;
+  font-size: 14.4px;
+  color: #444;
+}
+
+.avaliacao .nota {
+  font-weight: bold;
+  color: #43a047;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  margin: 32px 0;
+}
+
+.card {
+  background: #fff8f0;
+  border: 1px solid #ffd699;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.info {
+    padding: 16px;
+    text-align: center;
+}
+
+.info h4 {
+    margin-bottom: 8px;
+    font-size: 17.6px;
+    color: #ff8f00;
+}
+
+.texto,
+.nome-jogo, 
+.ranking-table td, 
+.ranking-table th {
+    text-align: center;
+    font-weight: bold;
+    color: #333333;
+    font-size: 16px;
+}
+
+.nome-jogo-ranking {
+    text-align: center;
+    font-weight: bold;
+    color: #ff8f00;
+    font-size: 19.2px;
+    margin-top: 5px;
+}
+
+.reviews {
+    margin-top: 8px;
+    font-size: 15.2px;
+    font-weight: bold;
+}
+
+.reviews.positivo {
+    color: #43a047;
+}
+
+.reviews.misto {
+    color: #ffa000;
+}
+
+.reviews.negativo {
+    color: #e53935;
+}
+
+.lancamento {
+    color: #ff7043;
+    font-weight: bold;
+    margin-top: 4.8px;
+}
+
+.preco {
+    color: #ffa000;
+    font-weight: bold;
+}
+
+.desconto {
+    color: #ffa000;
+    font-weight: bold;
+}
+
+.ranking-table s {
+    color: #999999;
+    font-weight: normal;
+}
+
+.ranking-table {
+    width: 100%;
+    border-collapse: separate; 
+    border-spacing: 0 12px;
+    margin-top: 24px;
+}
+
+.ranking-table thead tr {
+    background: linear-gradient(90deg, #ffa726, #ffcc80);
+    color: #333;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.ranking-table th {
+    padding: 12px;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 10px 10px 0 0;
+}
+
+.ranking-table tbody tr {
+    background: #fff8f0;
+    border: 1px solid #ffd699;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ranking-table tbody tr:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    background: #fff3e0;
+}
+
+.ranking-table td {
+    padding: 16px;
+    text-align: center;
+    font-size: 15.2px;
+    font-weight: bold;
+    color: #333;
+    vertical-align: middle;
+}
+
+.ranking-table td img {
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.ranking-table td img:hover {
+    transform: scale(1.05);
+}
+
+.ranking-table td:first-child {
+    font-size: 24px;
+    color: #ff8f00;
+}
+
+.ranking-table td:nth-child(3) {
+    font-size: 17.6px;
+    color: #ff7043;
+}
+
+.ranking-table .desconto {
+    color: #43a047;
+    font-weight: bold;
+}
+
+.ranking-table s {
+    color: #e57373;
+    font-weight: normal;
+}
+
+.ranking-table a {
+    display: inline-block;
+    padding: 6.4px 12.8px;
+    background: linear-gradient(90deg, #ffa726, #ffcc80);
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.ranking-table a:hover {
+    background: linear-gradient(90deg, #ffb74d, #ffe0b2);
+    transform: scale(1.05);
+}
+
+/* ===== Calendário ===== */
+.caixa h3 {
+    color: #ff8f00;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.caixa ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.caixa ul li {
+    margin: 8px 0;
+    padding: 8px;
+    background: #ffe0b2;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+.caixa ul li:hover {
+    background: #ffd699;
+}
+
+.calendario-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    background: #fff3e0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.calendario-table th, .calendario-table td {
+    border: 1px solid #ffd699;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.calendario-table th {
+    background-color: #ffcc80;
+    color: #333;
+}
+
+.calendario-table td {
+    background-color: #ffe0b2;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.calendario-table td:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.calendario-table .inicio {
+    background-color: #43a047;
+    color: #fff;
+}
+
+.calendario-table .fim {
+    background-color: #f44336;
+    color: #fff;
+}
+
+.caixa h4 {
+    text-align: center;
+    color: #ff8f00;
+    margin: 10px 0;
+}
+
+.categoria-box h3 {
+    background: #ffe0b2;
+    color: #333;
+    padding: 8px 16px;
+    border-left: 5px solid #ff8f00;
+    border-radius: 4px;
+    font-size: 19.2px;
+    margin-bottom: 16px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.caixa-footer {
+    background: #fff3e0;
+    border: 1px solid #ffd699;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    margin-top: 16px;
+    display: inline-block;
+}
+
+.caixa-footer p {
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 8px;
+    font-size: 14.4px;
+}
+
+.caixa-footer img {
+    border-radius: 8px;
+    width: 150px;
+    height: auto;
+    transition: transform 0.3s;
+}
+
+.caixa-footer img:hover {
+    transform: scale(1.05);
+}
+
